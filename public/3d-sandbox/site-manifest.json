@@ -1,8 +1,14 @@
 {
   "layout": "gallery",
-  "pullRequests": 8,
-  "images": 18,
+  "pullRequests": 11,
+  "images": 24,
   "imagePaths": [
+    "media/pr-866/04-village-clinic-arrival-side.png",
+    "media/pr-866/03-village-clinic-arrival-full.png",
+    "media/pr-865/04-creekside-measuring-bay-work-position.png",
+    "media/pr-865/03-creekside-measuring-bay-approach.png",
+    "media/pr-862/02-village-clinic-south-arch.png",
+    "media/pr-862/01-village-clinic-south-approach.png",
     "media/pr-852/02-village-clinic-south-arch.png",
     "media/pr-852/01-village-clinic-south-approach.png",
     "media/pr-850/02-supply-upper-balcony.png",
@@ -13,17 +19,17 @@
     "media/pr-846/01-frost-bay-cast.png",
     "media/pr-843/02-creekside-return-to-shed.png",
     "media/pr-843/01-creekside-fork-to-tree.png",
+    "media/pr-841/02-supply-house.png",
+    "media/pr-841/01-border-market.png",
     "media/pr-807/after-01-frost-bay.png",
     "media/pr-807/after-02-ice-bank.png",
     "media/pr-807/before-01-frost-bay.png",
     "media/pr-807/before-02-ice-bank.png",
     "media/pr-790/pond-first-vertex-water-preview.png",
-    "media/pr-790/pond-selected-four-points.png",
-    "media/pr-787/raised-stair-expanded.png",
-    "media/pr-787/ground-stair-width-preview.png"
+    "media/pr-790/pond-selected-four-points.png"
   ],
-  "latestCaptureAt": "2026-12-01T15:49:10.9991933Z",
+  "latestCaptureAt": "2026-12-02T13:09:34.3785311Z",
   "source": "3DSandboxTest Workbench",
   "url": "https://taiqi-dev.github.io/3d-sandbox/",
-  "publishedAt": "2026-12-01T21:54:00+00:00"
+  "publishedAt": "2026-12-02T14:16:19+00:00"
 }
