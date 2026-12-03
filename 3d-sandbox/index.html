@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="workbench-published-at" content="2026-12-02T14:16:19+00:00">
+  <meta name="workbench-published-at" content="2026-12-03T10:29:24+00:00">
   <meta name="color-scheme" content="dark">
   <title>最新截图 · 3D 沙盒</title>
   <style>
@@ -22,6 +22,8 @@
     header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 24px; margin-bottom: 24px; }
     h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 3.15rem); font-weight: 650; letter-spacing: -.045em; }
     .project { color: var(--muted); font-size: .9rem; }
+    .plan-link { display: inline-flex; align-items: center; min-height: 36px; margin-inline-start: 12px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--focus); text-underline-offset: 3px; }
+    .plan-link:hover { border-color: var(--focus); }
     .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 18px; }
     figure { min-width: 0; margin: 0; }
     .photo { display: block; aspect-ratio: 8 / 5; background: #090d09; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; cursor: zoom-in; }
@@ -53,8 +55,8 @@
 </head>
 <body>
   <main>
-    <header><h1>最新截图</h1><span class="project">3D 沙盒</span></header>
-    <p id="update" hidden>有新的截图快照。<button id="reload" type="button">刷新</button></p>
+    <header><h1>最新截图</h1><span class="project">3D 沙盒 <a class="plan-link" href="plan.html">本轮计划</a></span></header>
+    <p id="update" hidden>画廊或计划有更新。<button id="reload" type="button">刷新</button></p>
     <section class="gallery" aria-label="按取景时间排序的截图">
       <figure id="pr-866">
         <a class="photo" href="media/pr-866/04-village-clinic-arrival-side.png" data-pr="https://github.com/taiqi-dev/3D-Sandbox/pull/866">
