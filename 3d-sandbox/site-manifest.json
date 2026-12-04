@@ -1,8 +1,9 @@
 {
   "layout": "gallery",
-  "pullRequests": 4,
-  "images": 7,
+  "pullRequests": 5,
+  "images": 8,
   "imagePaths": [
+    "media/pr-897/01-gothic-watchhouse-facade.png",
     "media/pr-896/01-overlook-original.png",
     "media/pr-866/04-village-clinic-arrival-side.png",
     "media/pr-866/03-village-clinic-arrival-full.png",
@@ -11,9 +12,9 @@
     "media/pr-862/02-village-clinic-south-arch.png",
     "media/pr-862/01-village-clinic-south-approach.png"
   ],
-  "latestCaptureAt": "2026-12-04T16:08:16.2476101Z",
+  "latestCaptureAt": "2026-12-04T21:52:13.9641247Z",
   "source": "3DSandboxTest Workbench",
   "url": "https://taiqi-dev.github.io/3d-sandbox/",
   "planPath": "plan.html",
-  "publishedAt": "2026-12-04T19:21:47+00:00"
+  "publishedAt": "2026-12-04T22:21:40+00:00"
 }
